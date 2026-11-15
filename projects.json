@@ -19,7 +19,7 @@
     "title": "CAFÉ WEBSITE",
     "image": "image/cafe logo.webp",
     "description": "Contemporary café site with interactive menu, featured specials, photo gallery, and contact/ordering CTA; mobile-first and demo-ready.",
-    "liveUrl": "https://aliyank001.github.io/Coffee-frontend/",
+    "liveUrl": "https://coffee-24mm.vercel.app/",
     "githubUrl": "https://github.com/Aliyank001/Coffee-frontend.git",
     "category": "html"
   },
@@ -31,14 +31,7 @@
     "githubUrl": "https://github.com/Aliyank001/hair-transplant-frontend.git",
     "category": "html"
   },
-  {
-    "title": "PHYSIOTHERAPY CLINIC WEBSITE",
-    "image": "image/phsio pic.webp",
-    "description": "Physiotherapy clinic site highlighting treatments, therapist profiles, patient testimonials, and appointment contact options.",
-    "liveUrl": "https://aliyank001.github.io/physiocare-clinic-website-/",
-    "githubUrl": "https://github.com/Aliyank001/physiocare-clinic-website-.git",
-    "category": "html"
-  },
+ 
   {
     "title": "HOME DECORE WEBSITE",
     "image": "image/home decore pic.webp",
@@ -63,22 +56,7 @@
     "githubUrl": "https://github.com/Aliyank001/gym-website-frontend.git",
     "category": "html"
   },
-  {
-    "title": "CLEANING WEBSITE",
-    "image": "image/cleaning.webp",
-    "description": "Commercial cleaning service site with clear service packages, service area info, booking contact, and client testimonials.",
-    "liveUrl": "https://aliyank001.github.io/cleaning-frontend/",
-    "githubUrl": "https://github.com/Aliyank001/cleaning-frontend.git",
-    "category": "html"
-  },
-  {
-    "title": "CLINIC WEBSITE",
-    "image": "image/clinic logo.webp",
-    "description": "Clinic website focused on patient services, appointment booking, medical team introductions, and easy contact options.",
-    "liveUrl": "https://aliyank001.github.io/clinic-website-frontend/",
-    "githubUrl": "https://github.com/Aliyank001/clinic-website-frontend.git",
-    "category": "html"
-  },
+  
   {
     "title": "Calculator Webpage",
     "image": "image/calculator.webp",
