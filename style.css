@@ -975,7 +975,7 @@ header>.max-w-7xl {
 }
 
 .project-card:hover .project-img {
-    transform:scale(1.035)
+    transform:none
 }
 
 .project-overlay {
@@ -2084,7 +2084,7 @@ header>.max-w-7xl {
 .project-card { display:flex; flex-direction:column; }
 .project-card:focus-within { border-color:#8598cb; }
 .project-media { overflow:hidden; }
-.project-media .project-img { display:block; height:auto; aspect-ratio:16/10; }
+.project-media .project-img { display:block; height:auto; aspect-ratio:16/10; object-fit:contain; }
 .project-card .project-overlay { display:flex; flex:1; flex-direction:column; }
 .project-card .project-overlay h3 { min-height:0; font-weight:700; }
 .project-card .project-overlay p { min-height:0; color:#aabbd9; }
@@ -2138,3 +2138,4 @@ header>.max-w-7xl {
         to { opacity:1; translate:0 0; }
     }
 }
+
