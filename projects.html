@@ -32,6 +32,43 @@
                 <p>Browse client websites, responsive demos and web apps. Open a live preview or explore the source code where available.</p>
             </div>
         </section>
+        <section id="case-study" class="gallery-shell profile-panel case-study" aria-labelledby="case-study-title">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+                <div>
+                    <p class="section-tag">FEATURED CASE STUDY</p>
+                    <h2 id="case-study-title" class="section-heading">Client Requirements Portal</h2>
+                    <p>Early conversations about a website can leave out details about content, features, and scope. I built the Symmetric Code portal to collect those decisions in a project brief.</p>
+                    <div class="flex flex-wrap gap-3 case-study-links">
+                        <a href="https://clientrequirement.consulting/" class="btn-primary">Open live portal <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/Aliyank001/symmetric-code-portal" class="btn-outline">View source code</a>
+                    </div>
+                </div>
+                <img src="image/CR%20pic.webp" class="case-study-image" alt="Symmetric Code portal homepage with a project brief preview and a service selection prompt" width="1875" height="870" decoding="async">
+            </div>
+            <dl class="case-study-details grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                    <dt>My role</dt>
+                    <dd>I designed and built the questionnaire, review screen, PDF export, and sharing flow.</dd>
+                </div>
+                <div>
+                    <dt>Process</dt>
+                    <dd>I organized the intake into five steps and added an editable review screen so clients can correct details before exporting the brief.</dd>
+                </div>
+                <div>
+                    <dt>Implementation choices</dt>
+                    <dd>I used React and TypeScript for reusable form components, Vite and Tailwind CSS for the frontend, and jsPDF for PDF generation in the browser. Drafts are saved on the client’s device using local storage.</dd>
+                </div>
+                <div>
+                    <dt>Challenges</dt>
+                    <dd>Different projects need different questions, so the form shows follow-ups based on earlier answers. Where a browser can’t share a file directly, clients can download the PDF and attach it themselves.</dd>
+                </div>
+                <div>
+                    <dt>Outcome</dt>
+                    <dd>The deployed portal lets clients complete and review a website brief, then download a PDF they can share with the developer.</dd>
+                </div>
+            </dl>
+        </section>
+
         <section id="gallery" class="gallery-shell" tabindex="-1" aria-labelledby="gallery-title">
             <div class="gallery-toolbar">
                 <h2 id="gallery-title">Project gallery</h2>

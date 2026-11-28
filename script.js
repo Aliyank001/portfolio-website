@@ -599,7 +599,7 @@ initTilt();
             {
                 key: 'testimonials',
                 words: ['testimonial', 'reviews', 'feedback', 'client says', 'happy clients'],
-                reply: () => `Client feedback highlights: professional communication, clean UI, timely delivery, and performance-focused development. Aliyan has worked with 100+ happy clients.`
+                reply: () => `The Reviews section covers Zahra Skin & Laser Clinic, the Client Requirements Portal, and the Café Website.`
             },
             {
                 key: 'social',
